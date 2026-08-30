@@ -1,0 +1,6 @@
+{
+  "name": "Wii U Downloader",
+  "description": "Wii U Downloader for Android - Browse, queue, and download games, updates, DLCs, and homebrew. Made with love by elsen.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
